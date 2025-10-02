@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dimple Choudhary | Portfolio</title>
+  <!-- AOS Animation Library -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0d0d0d;
+      color: #f5f5f5;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+    header h1 { font-size: 2rem; color: #00bcd4; }
+    header p { font-size: 1rem; color: #aaa; }
+    nav { margin-top: 10px; }
+    nav a {
+      color: #f5f5f5;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #00bcd4; }
+    section {
+      padding: 80px 20px;
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+    }
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #00bcd4;
+      text-transform: uppercase;
+    }
+    .about img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 3px solid #00bcd4;
+      margin-bottom: 20px;
+      object-fit: cover;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,188,212,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 0 20px rgba(0,188,212,0.3);
+    }
+    ul { list-style: none; padding: 0; }
+    ul li { padding: 8px 0; }
+    footer {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+      color: #aaa;
+    }
+    footer a {
+      color: #00bcd4;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header data-aos="fade-down">
+    <h1>Dimple Choudhary</h1>
+    <p>Student | Aspiring Computer Science Engineer</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="about" data-aos="fade-up">
+    <h2>About Me</h2>
+    <img src="https://github.com/wwwdimple2812-maker/dimple-/blob/main/profile%20pic.jpeg?raw=true" alt="Profile Picture">
+    <p>
+      Hi, I’m <b>Dimple Choudhary</b>, currently pursuing my Bachelor of Technology in Computer Science and Engineering 
+      at Hyderabad Institute of Technology and Management (2025–2029).  
+      Passionate about technology, problem solving, and creating impactful solutions, I actively participate in projects, hackathons, and student communities.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section id="education" data-aos="fade-right">
+    <h2>Education</h2>
+    <div class="card">
+      <h3>Hyderabad Institute of Technology and Management</h3>
+      <p>Bachelor of Technology in Computer Science and Engineering (2025 – 2029)</p>
+      <p>Hyderabad, India</p>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" data-aos="fade-left">
+    <h2>Projects</h2>
+    <div class="card">
+      <h3>Generative AI-based Timetable Generator</h3>
+      <p>Collaborated in the <b>Smart India Hackathon</b> on a project focused on developing an AI-powered timetable generator. 
+      Contributed to ideation, design, and problem-solving, gaining exposure to AI concepts and real-world teamwork.</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" data-aos="zoom-in">
+    <h2>Skills</h2>
+    <div class="card">
+      <ul>
+        <li>Programming Fundamentals</li>
+        <li>AI Concepts & Problem Solving</li>
+        <li>Tools: ChatGPT, Repl.it, Cursor.AI, Napkin.AI</li>
+        <li>Team Collaboration</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements" data-aos="fade-up">
+    <h2>Achievements</h2>
+    <div class="card" data-aos="flip-left">
+      <h3>International Press Delegate</h3>
+      <p>EDEN Model United Nations (MUN) 2024, T-hub 2024</p>
+    </div>
+    <div class="card" data-aos="flip-right">
+      <h3>Journalist - International Press Committee</h3>
+      <p>Worked as a journalist covering global discussions and debates, actively reporting and documenting international policy discussions.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" data-aos="fade-up">
+    <h2>Contact Me</h2>
+    <p>You can reach me via:</p>
+    <p>
+      <a href="mailto:dimplechoudhary@gmail.com">dimplechoudhary@gmail.com</a> | 
+      <a href="tel:+919392963074">+91-93929 63074</a>
+    </p>
+    <p>
+      <a href="https://www.linkedin.com/in/dimple-choudhary-8b02b7346/" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/wwwdimple2812-maker" target="_blank">GitHub</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Dimple Choudhary | All Rights Reserved</p>
+  </footer>
+
+  <!-- AOS JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+</body>
+</html>
